@@ -17,7 +17,7 @@ angle = 360/NUM_TURTLES
 
 
 turtle.tracer(False)
-#Turtle Creation
+# Turtle Creation
 for i in range(NUM_TURTLES):#[0,1,2,3
     temp = turtle.Turtle()
     temp.color(random.choice(color_list))
